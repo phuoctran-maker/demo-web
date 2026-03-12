@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-cream: #faf8f5;
+  --color-charcoal: #1a1a1a;
+  --color-terracotta: #c45c3e;
+  --color-sage: #8b9f7e;
+  --color-sand: #e8e0d5;
+  --color-gold: #b8860b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased text-[var(--color-charcoal)] bg-[var(--color-cream)];
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+}
